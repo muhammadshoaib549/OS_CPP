@@ -11,6 +11,8 @@ int main ()
         cout << endl; 
         exit(0);
     }else if (pid > 0){
+        //wait(NULL): This is the most important part for the parent.
+        //  It tells the parent to "pause" and wait until the child finished executing.
         int cpid = wait(NULL);
         cout << "I am a parent process and my PID is: " << getpid();
         cout << endl << "PID : " << pid << endl; 
