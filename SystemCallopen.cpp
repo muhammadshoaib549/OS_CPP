@@ -16,7 +16,6 @@ int main() {
     cin >> filename;
 
     cout << "Enter content: ";
-    cin.ignore(); // clear newline from buffer
     getline(cin, content);
 
     // Open (or create) file with read/write permissions for user, group, others

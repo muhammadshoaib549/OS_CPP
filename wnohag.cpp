@@ -41,3 +41,16 @@ int main() {
     }
     return 0;
 }
+
+/*
+***********************Explanation of WNOHANG and waitpid***********************
+Blocking (Simple wait): Tumne apne dost (Child) ko biryani lene bheja. 
+Tum ghar ke darwaze par kharay ho gaye aur jab tak wo nahi aya, tumne h हिलna bhi munasib nahi samjha. Tum "block" ho gaye ho.
+
+Non-Blocking (WNOHANG): Tumne dost ko bheja, lekin tum darwaze par kharay nahi hue. 
+Tum room mein aye, mobile chalaya, thori parhai ki, aur har 5 minute baad darwaze par 
+ja kar check kiya: "Yar aya ke nahi?" Agar nahi aya, to tum wapis apna kaam karne lag gaye.
+
+WNOHANG ka matlab hai: "Check karo, magar wait mat karo."
+
+*/
