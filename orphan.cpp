@@ -13,6 +13,9 @@ int main()
         sleep(10);
         cout << "Hey, I am a child process\n";
         exit(0);
+        /*
+        System.out.println(exit(0)); // Ye line kabhi execute nahi hogi, kyunki exit(0) ke baad program terminate ho jata hai.
+        */
     }
     return 0;
 
